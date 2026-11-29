@@ -12138,3 +12138,29 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-11-28,19:47,6096,6096 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Püspökladány,4
 2026-11-28,19:47,39811,39811 passenger train,személy,Csorna – Szombathely,,Szil-Sopronnémeti,12
 2026-11-28,19:47,5133,5133 passenger train,személy,Füzesabony – Nyíregyháza,,Mezőkeresztes-Mezőnyárád,1
+2026-11-29,01:23,3030,3030 passenger train,személy,Budapest – Hatvan,80,Rákos,16
+2026-11-29,01:23,347,347 DACIA - RUTHENIA EuroCity,IC,Bucureşti Nord – Wien Westbf,,Békéscsaba,0
+2026-11-29,01:23,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,0
+2026-11-29,01:23,6098,6098 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2026-11-29,01:23,4810,4810 passenger train,személy,Budapest – Komárom,,Tatabánya,9
+2026-11-29,01:23,4980,4980 passenger train,személy,Budapest – Győr,1,Budapest-Déli,0
+2026-11-29,01:23,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Debrecen,0
+2026-11-29,01:23,2610,2610 passenger train,személy,Budapest – Szolnok,100a,Monor,1
+2026-11-29,01:23,9929,9929 passenger train,személy,Győr – Sopron,8,Sopron,0
+2026-11-29,01:23,2620,2620 passenger train,személy,Budapest – Szolnok,100a,Budapest-Nyugati,0
+2026-11-29,01:23,2648,2648 passenger train,személy,Budapest – Szolnok,100a,Szolnok,0
+2026-11-29,01:23,2900,2900 passenger train,személy,Dabas – Kőbánya,,Ócsa,0
+2026-11-29,01:23,4968,4968 passenger train,személy,Budapest – Győr,1,Nagyszentjános,0
+2026-11-29,01:23,3610,3610 passenger train,személy,Budapest – Nagykáta,,Maglódi nyaraló,2
+2026-11-29,01:23,2010,2010 passenger train,személy,Budapest – Esztergom,2,Piliscsév,4
+2026-11-29,01:23,261,261 railjet xpress,IC,Budapest – München Hbf Gl.5,,Budapest-Keleti,0
+2026-11-29,01:23,2310,2310 passenger train,személy,Budapest – Szob,70,Sződ-Sződliget,0
+2026-11-29,01:23,2080,2080 passenger train,személy,Budapest – Esztergom,2,Budapest-Nyugati,0
+2026-11-29,01:23,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,54
+2026-11-29,01:23,3388,3388 passenger train,személy,Budapest – Szolnok,100a,Újszász,0
+2026-11-29,01:23,2978,2978 passenger train,személy,Kőbánya – Lajosmizse,142,Lajosmizse,0
+2026-11-29,01:23,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Debrecen,0
+2026-11-29,01:23,2510,2510 passenger train,személy,Budapest – Vác,70,Máriaudvar,1
+2026-11-29,01:23,4220,4220 passenger train,személy,Budapest – Dunaújváros,42,Százhalombatta,0
+2026-11-29,01:23,4770,4770 passenger train,személy,Budapest – Székesfehérvár,30a,Székesfehérvár,0
+2026-11-29,01:23,4780,4780 passenger train,személy,Budapest – Székesfehérvár,30a,Budapest-Kelenföld,0
