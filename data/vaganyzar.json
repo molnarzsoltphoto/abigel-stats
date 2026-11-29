@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-11-28T20:58:35.038733+01:00",
+ "frissitve": "2026-11-29T08:22:08.568122+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -173,16 +173,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.12.07-12.09_porpac-csorna_repcelak-csorna_vaganyzar_1620_vonali_szemelyvonati_hirdetmenye.pdf"
   },
   {
-   "line": "17",
-   "route": "Szombathely – Zalaszentiván",
-   "startRaw": "2026. november 9.",
-   "endRaw": "2026. november 28.",
-   "start": "2026-11-09",
-   "end": "2026-11-28",
-   "desc": "A Szombathely – Zalaszentiván vasútvonalon végzett pályakarbantartási munkák miatt a hirdetményen szereplő vonatok helyett a fejlécükben megjelölt napokon Egervár-Vasboldogasszony – Zalaegerszeg állomások között vonatpótló autóbuszok közlekednek a sárga alapon megjelölt menetrend szerint. Zalaszentlőrinc - Zalaszentiván állomások között a kék alapon megjelölt menetrend szerint összekötő járatok közlekednek.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.11.09-11.28_egervar-vasboldogasszony-zalaegerszeg_vaganyzar_1725_vonali_hirdetmenye.pdf"
-  },
-  {
    "line": "20",
    "route": "Szombathely – Hegyeshalom",
    "startRaw": "2026. december 7.",
@@ -191,16 +181,6 @@
    "end": "2026-12-09",
    "desc": "A Szombathely – Hegyeshalom vasútvonalon végzett pályakarbantartási munkák miatt a hirdetményen szereplő vonatok a fejlécükben megjelölt napokon módosított menetrend szerint közlekednek. Szombathely / Porpác – Csorna, illetve Répcelak - Csorna állomások között vonatpótló autóbuszok közlekednek a sárga alapon megjelölt módosított menetrend szerint.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.12.07-12.09_porpac-csorna_repcelak-csorna_vaganyzar_1620_vonali_szemelyvonati_hirdetmenye.pdf"
-  },
-  {
-   "line": "25",
-   "route": "Szombathely – Zalaszentiván",
-   "startRaw": "2026. november 9.",
-   "endRaw": "2026. november 28.",
-   "start": "2026-11-09",
-   "end": "2026-11-28",
-   "desc": "A Szombathely – Zalaszentiván vasútvonalon végzett pályakarbantartási munkák miatt a hirdetményen szereplő vonatok helyett a fejlécükben megjelölt napokon Egervár-Vasboldogasszony – Zalaegerszeg állomások között vonatpótló autóbuszok közlekednek a sárga alapon megjelölt menetrend szerint. Zalaszentlőrinc - Zalaszentiván állomások között a kék alapon megjelölt menetrend szerint összekötő járatok közlekednek.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.11.09-11.28_egervar-vasboldogasszony-zalaegerszeg_vaganyzar_1725_vonali_hirdetmenye.pdf"
   },
   {
    "line": "29",
