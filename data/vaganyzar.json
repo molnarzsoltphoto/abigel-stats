@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-01T02:57:18.746686+01:00",
+ "frissitve": "2026-12-02T03:19:18.979535+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -75,12 +75,12 @@
   {
    "line": "0",
    "route": "",
-   "startRaw": "2026. november 30.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-30",
-   "end": "2026-12-01",
-   "desc": "Ausztriában végzett pályafelújítási munkák miatt egyes nemzetközi vonatok (nj466 (40462); EN463 (40467, 40237) KÁLMÁN IMRE; rjx267) módosított menetrend szerint közlekednek. / Due to track reconstruction works in Austria, certain international trains to Budapest (nj466 (40462); EN463 (40467, 40237) KÁLMÁN IMRE; rjx267) run according to modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-69_tajekoztato_zurich_en.pdf"
+   "startRaw": "2026. december 9.",
+   "endRaw": "2026. december 9.",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "desc": "Az Ukrajnában végzett pályafelújítási munkák miatt egyes vonatok nem közlekednek vagy rövidített útvonalon közlekednek. / Due to track reconstruction works in Ukraine, certain trains are suspended or run on a shortened route. / У зв’язку з ремонтними роботами на залізничних коліях в Україні окремі поїзди не курсуватимуть або курсуватимуть за скороченим маршрутом.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-68_tajekoztato_chop_261209.pdf"
   },
   {
    "line": "1",
@@ -293,26 +293,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v2_hirdetmeny_80a_aszod_-_balassagyarmat_1130-1211.pdf"
   },
   {
-   "line": "80",
-   "route": "Szerencs – Sátoraljaújhely",
-   "startRaw": "2026. november 27.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "desc": "Karbantartási munkák miatt Szerencs és Sátoraljaújhely között egyes vonatok helyett MÁVBUSZ-ok közlekednek. Due to track reconstruction works, MÁVBUSZ services operate between Szerencs and Sátoraljaújhely instead of certain trains.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_080_szegi_bodrogolaszi_web.pdf"
-  },
-  {
-   "line": "100",
-   "route": "Budapest – Cegléd – Szeged",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-04",
-   "end": "2026-12-01",
-   "desc": "Karbantartás miatt a Budapest – Cegléd – Záhony és a Budapest – Cegléd – Szeged vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Cegléd – Záhony and on the a Budapest – Cegléd – Szeged lines run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v2_hirdetmeny_100_kobanya-kispest_1104-1201.pdf"
-  },
-  {
    "line": "100",
    "route": "Szolnok – Debrecen – Záhony",
    "startRaw": "2026. december 2.",
@@ -321,16 +301,6 @@
    "end": "2026-12-12",
    "desc": "Karbantartás miatt a Budapest – Szolnok – Debrecen – Záhony vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Szolnok – Debrecen – Záhony line run according to a modified timetable.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v9_hirdetmeny_100_kobanya-kispest_1202-1212.pdf"
-  },
-  {
-   "line": "100a",
-   "route": "Budapest – Cegléd – Szeged",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-04",
-   "end": "2026-12-01",
-   "desc": "Karbantartás miatt a Budapest – Cegléd – Záhony és a Budapest – Cegléd – Szeged vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Cegléd – Záhony and on the a Budapest – Cegléd – Szeged lines run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_100a_kobanya-kispest_1104-1201_v1027.pdf"
   },
   {
    "line": "106",
@@ -353,16 +323,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v8_hirdetmeny_110_kobanya-kispest_1104-1212.pdf"
   },
   {
-   "line": "120",
-   "route": "Újszász – Szolnok – Békéscsaba",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 12.",
-   "start": "2026-11-04",
-   "end": "2026-12-12",
-   "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v6_hirdetmeny_120_kobanya-kispest_1104-1212.pdf"
-  },
-  {
    "line": "120a",
    "route": "Újszász – Szolnok – Békéscsaba",
    "startRaw": "2026. november 4.",
@@ -371,6 +331,16 @@
    "end": "2026-12-12",
    "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v5_hirdetmeny_120a_kobanya-kispest_1104-1212.pdf"
+  },
+  {
+   "line": "120",
+   "route": "Újszász – Szolnok – Békéscsaba",
+   "startRaw": "2026. november 4.",
+   "endRaw": "2026. december 12.",
+   "start": "2026-11-04",
+   "end": "2026-12-12",
+   "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v6_hirdetmeny_120_kobanya-kispest_1104-1212.pdf"
   },
   {
    "line": "127",
@@ -423,16 +393,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_varosi_park_csongrad_also_a4_web.pdf"
   },
   {
-   "line": "130",
-   "route": "Szentes – Hódmezővásárhely",
-   "startRaw": "2026. november 27.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "desc": "Karbantartási munkák miatt Szentes – Hódmezővásárhely között egy hajnali és egy esti vonat helyett MÁVBUSZ közlekedik. Due to maintenance works, MÁVBUSZ services operate instead of an early morning train and of an evening train between Szentes and Hódmezővásárhely.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_130_mh_trkp_38473_a4.pdf"
-  },
-  {
    "line": "131a",
    "route": "Szeged – Hódmezővásárhely",
    "startRaw": "2026. november 15.",
@@ -473,26 +433,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_135_sg_hmvh_1209_10.pdf"
   },
   {
-   "line": "140",
-   "route": "Budapest – Cegléd – Szeged",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-04",
-   "end": "2026-12-01",
-   "desc": "Karbantartás miatt a Budapest – Cegléd – Záhony és a Budapest – Cegléd – Szeged vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Cegléd – Záhony and on the a Budapest – Cegléd – Szeged lines run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v4_hirdetmeny_140_kobanya-kispest_1104-1201.pdf"
-  },
-  {
-   "line": "142",
-   "route": "Budapest – Lajosmizse",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 1.",
-   "start": "2026-11-04",
-   "end": "2026-12-01",
-   "desc": "Karbantartás miatt a Budapest – Lajosmizse vonalon a vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, trains on the Budapest – Lajosmizse line run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/hirdetmeny_142_kobanya-kispest_1104-1201_v1103.pdf"
-  },
-  {
    "line": "142",
    "route": "Kőbánya-Kispest – Kispest",
    "startRaw": "2026. december 6.",
@@ -510,7 +450,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
   },
   {
    "line": "147",
@@ -520,7 +460,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
   }
  ]
 }
