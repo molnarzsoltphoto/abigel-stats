@@ -1,5 +1,4 @@
 datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_db,legtobbet_keso,legtobbet_perc,tr_osszes,tr_kesik_db,tr_kesik_pct,tr_atlag_perc,tr_max_perc,tr_legtobbet_keso,tr_legtobbet_perc
-2026-10-04,02:11,31,3,22,43,28,2,1,0,7 RUTHENIA fast train,43,20,3,15,22,43,7 RUTHENIA fast train,43
 2026-10-05,02:17,14,1,46,46,10,0,1,0,7 RUTHENIA fast train,46,14,1,7,46,46,7 RUTHENIA fast train,46
 2026-10-06,03:58,136,4,41,87,127,1,2,1,7 RUTHENIA fast train,87,120,4,3,41,87,7 RUTHENIA fast train,87
 2026-10-07,03:05,33,2,36,61,25,1,0,1,7 RUTHENIA fast train,61,32,2,6,36,61,7 RUTHENIA fast train,61
@@ -59,3 +58,4 @@ datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_
 2026-12-01,12:16,508,60,11,31,444,48,12,0,39514 passenger train,31,248,57,23,12,31,39514 passenger train,31
 2026-12-02,19:04,621,167,14,99,449,107,59,1,277 METROPOLITAN railjet,99,302,95,31,15,99,277 METROPOLITAN railjet,99
 2026-12-03,23:14,322,61,17,62,260,33,27,1,711 NAPFÉNY InterCity,62,171,55,32,17,62,711 NAPFÉNY InterCity,62
+2026-12-04,12:51,525,111,12,67,411,91,19,1,75 CLAUDIOPOLIS - FOGARAS InterCity,67,266,79,30,14,67,75 CLAUDIOPOLIS - FOGARAS InterCity,67
