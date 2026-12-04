@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-04T08:53:33.279839+01:00",
+ "frissitve": "2026-12-04T21:47:07.580927+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -26,11 +26,11 @@
    "line": "0",
    "route": "Hidasnémeti – Kassa",
    "startRaw": "2026. október 5.",
-   "endRaw": "2026. december 12.",
+   "endRaw": "2026. december 20.",
    "start": "2026-10-05",
-   "end": "2026-12-12",
+   "end": "2026-12-20",
    "desc": "A Szlovákiában végzett karbantartás miatt egyes HERNÁD InterCity (184, 186, 188, 189, 191, 193) vonatok helyett Hidasnémeti és Kassa között vonatpótló autóbuszok közlekednek. / Due to track reconstruction works in Slovakia replacement buses will operate between Hidasnémeti and Košice instead of certain HERNÁD InterCity (184, 186, 188, 189, 191, 193) trains.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/tajekoztato_10-58_261005-1212_hidasnemeti-kassa_a4.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/tajekoztato_10-58_261005-1220_hidasnemeti-kassa_a4.pdf"
   },
   {
    "line": "0",
