@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-03T08:11:19.987043+01:00",
+ "frissitve": "2026-12-04T08:53:33.279839+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -306,11 +306,21 @@
    "line": "106",
    "route": "",
    "startRaw": "2025. október 19.",
-   "endRaw": "2026. december 31.",
+   "endRaw": "2026. december 12.",
    "start": "2025-10-19",
-   "end": "2026-12-31",
+   "end": "2026-12-12",
    "desc": "Új nyomvonalat kap a 106-os vasútvonal: az új pálya megépítéséig Debrecen–Nagykereki között pótlóbuszok szállítják az utasokat. The 106 railway line will get a new route: until the new track is built, replacement buses operate between Debrecen and Nagykereki.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/hirdetmeny_106_20251029_jav20260507.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/hirdetmeny_106_20251029_jav20261212.pdf"
+  },
+  {
+   "line": "106",
+   "route": "",
+   "startRaw": "2026. december 13.",
+   "endRaw": "2027. június 18.",
+   "start": "2026-12-13",
+   "end": "2027-06-18",
+   "desc": "Új nyomvonalat kap a 106-os vasútvonal: az új pálya megépítéséig Debrecen–Nagykereki között pótlóbuszok szállítják az utasokat. The 106 railway line will get a new route: until the new track is built, replacement buses operate between Debrecen and Nagykereki.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/hirdetmeny_106_20261213.pdf"
   },
   {
    "line": "110",
@@ -323,16 +333,6 @@
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v8_hirdetmeny_110_kobanya-kispest_1104-1212.pdf"
   },
   {
-   "line": "120",
-   "route": "Újszász – Szolnok – Békéscsaba",
-   "startRaw": "2026. november 4.",
-   "endRaw": "2026. december 12.",
-   "start": "2026-11-04",
-   "end": "2026-12-12",
-   "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v6_hirdetmeny_120_kobanya-kispest_1104-1212.pdf"
-  },
-  {
    "line": "120a",
    "route": "Újszász – Szolnok – Békéscsaba",
    "startRaw": "2026. november 4.",
@@ -341,6 +341,16 @@
    "end": "2026-12-12",
    "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v5_hirdetmeny_120a_kobanya-kispest_1104-1212.pdf"
+  },
+  {
+   "line": "120",
+   "route": "Újszász – Szolnok – Békéscsaba",
+   "startRaw": "2026. november 4.",
+   "endRaw": "2026. december 12.",
+   "start": "2026-11-04",
+   "end": "2026-12-12",
+   "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v6_hirdetmeny_120_kobanya-kispest_1104-1212.pdf"
   },
   {
    "line": "128",
@@ -375,32 +385,12 @@
   {
    "line": "131a",
    "route": "Szeged – Hódmezővásárhely",
-   "startRaw": "2026. november 15.",
-   "endRaw": "2026. december 3.",
-   "start": "2026-11-15",
-   "end": "2026-12-03",
-   "desc": "Karbantartás miatt a TramTrain járatok csak Szeged, vasútállomás és Szeged, Rókus vasútállomás között, a békéscsabai személyvonatok csak Hódmezővásárhely állomástól/-ig közlekednek. Szeged és Hódmezővásárhely között MÁVBUSZ-okkal utazhatnak. Due to reconstruction works, the TramTrain services run only between Szeged, vasútállomás and Szeged, Rókus vasútállomás, trains on the Szeged – Békéscsaba line operate only to/from Hódmezővásárhely. MÁVBUSZ services run between Szeged and Hódmezővásárhely",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_135_sgrokus_hmvhnepkert_1115_1203.pdf"
-  },
-  {
-   "line": "131a",
-   "route": "Szeged – Hódmezővásárhely",
    "startRaw": "2026. december 9.",
    "endRaw": "2026. december 10.",
    "start": "2026-12-09",
    "end": "2026-12-10",
    "desc": "Karbantartás miatt a TramTrain járatok csak Szeged, vasútállomás és Szeged, Rókus vasútállomás között, a békéscsabai személyvonatok csak Hódmezővásárhely állomástól/-ig közlekednek. Szeged és Hódmezővásárhely között MÁVBUSZ-okkal utazhatnak. Due to reconstruction works, the TramTrain services run only between Szeged, vasútállomás and Szeged, Rókus vasútállomás, trains on the Szeged – Békéscsaba line operate only to/from Hódmezővásárhely. MÁVBUSZ services run between Szeged and Hódmezővásárhely.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v2_hirdetmeny_131_sg_hmvh_1209_10.pdf"
-  },
-  {
-   "line": "135",
-   "route": "Szeged – Hódmezővásárhely",
-   "startRaw": "2026. november 15.",
-   "endRaw": "2026. december 3.",
-   "start": "2026-11-15",
-   "end": "2026-12-03",
-   "desc": "Karbantartás miatt a TramTrain járatok csak Szeged, vasútállomás és Szeged, Rókus vasútállomás között, a békéscsabai személyvonatok csak Hódmezővásárhely állomástól/-ig közlekednek. Szeged és Hódmezővásárhely között MÁVBUSZ-okkal utazhatnak. Due to reconstruction works, the TramTrain services run only between Szeged, vasútállomás and Szeged, Rókus vasútállomás, trains on the Szeged – Békéscsaba line operate only to/from Hódmezővásárhely. MÁVBUSZ services run between Szeged and Hódmezővásárhely",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_135_sgrokus_hmvhnepkert_1115_1203.pdf"
   },
   {
    "line": "135",
@@ -430,7 +420,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
   },
   {
    "line": "147",
@@ -440,7 +430,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
   }
  ]
 }
