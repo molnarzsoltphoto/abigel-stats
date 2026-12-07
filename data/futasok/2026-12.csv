@@ -2617,3 +2617,11 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-06,19:52,36618,36618 passenger train,személy,Debrecen – Tiszalök,109,Hajdúvid,0
 2026-12-06,19:52,39811,39811 passenger train,személy,Csorna – Szombathely,,Csorna,8
 2026-12-06,19:52,5133,5133 passenger train,személy,Füzesabony – Nyíregyháza,,Mezőkeresztes-Mezőnyárád,2
+2026-12-07,02:06,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,0
+2026-12-07,02:06,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,0
+2026-12-07,02:06,2310,2310 passenger train,személy,Budapest – Szob,70,Szob,1
+2026-12-07,02:06,6020,6020 passenger train,személy,Budapest – Debrecen,100,Budapest-Nyugati,0
+2026-12-07,02:06,2610,2610 passenger train,személy,Budapest – Szolnok,100a,Abony,0
+2026-12-07,02:06,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,4
+2026-12-07,02:06,347,347 DACIA EuroCity,IC,Bucureşti Nord – Wien Westbf,,Curtici,0
+2026-12-07,02:06,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Szolnok,0
