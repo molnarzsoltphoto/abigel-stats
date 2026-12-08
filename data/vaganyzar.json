@@ -1,17 +1,7 @@
 {
- "frissitve": "2026-12-07T09:02:07.039992+01:00",
+ "frissitve": "2026-12-08T02:56:59.464880+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
-  {
-   "line": "0",
-   "route": "",
-   "startRaw": "2026. március 16.",
-   "endRaw": "2026. december 7.",
-   "start": "2026-03-16",
-   "end": "2026-12-07",
-   "desc": "A Németországban végzett pályafelújítási munkák miatt a HUNGÁRIA Railjet vonat 2026. március 16-tól december 7-ig, hétfői napokon, 2026. szeptember 30-tól október 6-ig naponta rövidített útvonalon közlekedik. / Due to track reconstruction works in Germany HUNGARIA Railjet trains run on shortened route on Mondays from 16 March to 7 December 2026 and daily from 30 September to 6 October 2026.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-56_tajekoztato_decin-berlin_260930-1006-1207_0.pdf"
-  },
   {
    "line": "0",
    "route": "Budapest – Marosvásárhely",
