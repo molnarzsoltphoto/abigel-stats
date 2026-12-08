@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-08T02:56:59.464880+01:00",
+ "frissitve": "2026-12-08T19:18:11.673109+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -61,6 +61,16 @@
    "end": "2026-12-09",
    "desc": "Az Ukrajnában végzett pályafelújítási munkák miatt egyes vonatok nem közlekednek vagy rövidített útvonalon közlekednek. / Due to track reconstruction works in Ukraine, certain trains are suspended or run on a shortened route. / У зв’язку з ремонтними роботами на залізничних коліях в Україні окремі поїзди не курсуватимуть або курсуватимуть за скороченим маршрутом.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-68_tajekoztato_chop_261209.pdf"
+  },
+  {
+   "line": "0",
+   "route": "",
+   "startRaw": "2026. december 14.",
+   "endRaw": "2027. január 25.",
+   "start": "2026-12-14",
+   "end": "2027-01-25",
+   "desc": "A Németországban végzett pályafelújítási munkák miatt a HUNGÁRIA Railjet vonat hétfői napokon rövidített útvonalon közlekedik. / Due to track reconstruction works in Germany, the HUNGARIA Railjet trains run on shortened route on mondays.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-70_tajekoztato_decin-berlin_261213-270125.pdf"
   },
   {
    "line": "1",
@@ -320,7 +330,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
   },
   {
    "line": "147",
@@ -330,7 +340,7 @@
    "start": "2026-08-03",
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407_0.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_a4_20407.pdf"
   }
  ]
 }
