@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-09T12:15:34.080462+01:00",
+ "frissitve": "2026-12-10T03:57:55.450616+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -54,13 +54,13 @@
   },
   {
    "line": "0",
-   "route": "",
-   "startRaw": "2026. december 9.",
-   "endRaw": "2026. december 9.",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "desc": "Az Ukrajnában végzett pályafelújítási munkák miatt egyes vonatok nem közlekednek vagy rövidített útvonalon közlekednek. / Due to track reconstruction works in Ukraine, certain trains are suspended or run on a shortened route. / У зв’язку з ремонтними роботами на залізничних коліях в Україні окремі поїзди не курсуватимуть або курсуватимуть за скороченим маршрутом.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-68_tajekoztato_chop_261209.pdf"
+   "route": "Magyarország – Ukrajna",
+   "startRaw": "2026. december 13.",
+   "endRaw": "2027. április 30.",
+   "start": "2026-12-13",
+   "end": "2027-04-30",
+   "desc": "Magyarország és Ukrajna között az alábbi vonatok közlekednek. Egyes vonatok nem vagy rövidített útvonalon közlekednek. / The following trains operate between Hungary and Ukraine. Certain designated trains run on shortened routes or cancelled. / Поїзди, що курсують між Угорщиною та Україною. Окремі поїзди не курсуватимуть або курсуватимуть за скороченим маршрутом.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-71_tajekoztato_ukrajna_261213_a3.pdf"
   },
   {
    "line": "0",
@@ -111,26 +111,6 @@
    "end": "2026-12-12",
    "desc": "A Déli Körvasút fejlesztése miatt Budapest-Kelenföld és Budapest-Keleti / Kőbánya-Kispest között a vonatok menetrendje jelentősen változik. Due to the development of the Southern Circular Railway, train schedules between Budapest-Kelenföld and Budapest-Keleti / Kőbánya-Kispest, change significantly.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_001_030a_030_040a_trkp_deli_kizaras_okt10-11_a4_5.pdf"
-  },
-  {
-   "line": "16",
-   "route": "Szombathely – Hegyeshalom",
-   "startRaw": "2026. december 7.",
-   "endRaw": "2026. december 9.",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "desc": "A Szombathely – Hegyeshalom vasútvonalon végzett pályakarbantartási munkák miatt a hirdetményen szereplő vonatok a fejlécükben megjelölt napokon módosított menetrend szerint közlekednek. Szombathely / Porpác – Csorna, illetve Répcelak - Csorna állomások között vonatpótló autóbuszok közlekednek a sárga alapon megjelölt módosított menetrend szerint.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.12.07-12.09_porpac-csorna_repcelak-csorna_vaganyzar_1620_vonali_szemelyvonati_hirdetmenye.pdf"
-  },
-  {
-   "line": "20",
-   "route": "Szombathely – Hegyeshalom",
-   "startRaw": "2026. december 7.",
-   "endRaw": "2026. december 9.",
-   "start": "2026-12-07",
-   "end": "2026-12-09",
-   "desc": "A Szombathely – Hegyeshalom vasútvonalon végzett pályakarbantartási munkák miatt a hirdetményen szereplő vonatok a fejlécükben megjelölt napokon módosított menetrend szerint közlekednek. Szombathely / Porpác – Csorna, illetve Répcelak - Csorna állomások között vonatpótló autóbuszok közlekednek a sárga alapon megjelölt módosított menetrend szerint.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/vaganyzari_hirdetmeny_2026.12.07-12.09_porpac-csorna_repcelak-csorna_vaganyzar_1620_vonali_szemelyvonati_hirdetmenye.pdf"
   },
   {
    "line": "30a",
