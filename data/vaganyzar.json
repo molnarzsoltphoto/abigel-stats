@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-10T23:35:57.674606+01:00",
+ "frissitve": "2026-12-11T15:59:42.432132+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -60,7 +60,7 @@
    "start": "2026-12-13",
    "end": "2027-04-30",
    "desc": "Magyarország és Ukrajna között az alábbi vonatok közlekednek. Egyes vonatok nem vagy rövidített útvonalon közlekednek. / The following trains operate between Hungary and Ukraine. Certain designated trains run on shortened routes or cancelled. / Поїзди, що курсують між Угорщиною та Україною. Окремі поїзди не курсуватимуть або курсуватимуть за скороченим маршрутом.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-71_tajekoztato_ukrajna_261213_a3.pdf"
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-71_tajekoztato_ukrajna_261213_a3_0.pdf"
   },
   {
    "line": "0",
@@ -281,26 +281,6 @@
    "end": "2026-12-12",
    "desc": "Karbantartási munkák miatt a vonatok menetrendje módosul, Kiskunfélegyháza és Szentes között MÁVBUSZ-ok közlekednek. Due to track reconstruction works, some trains run according to modified timetable, MÁVBUSZ services operate between Kiskunfélegyháza and Szentes stations.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mavbusz_147_mh_trkp_varosi_park_csongrad_also_a4_web.pdf"
-  },
-  {
-   "line": "131a",
-   "route": "Szeged – Hódmezővásárhely",
-   "startRaw": "2026. december 9.",
-   "endRaw": "2026. december 10.",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "desc": "Karbantartás miatt a TramTrain járatok csak Szeged, vasútállomás és Szeged, Rókus vasútállomás között, a békéscsabai személyvonatok csak Hódmezővásárhely állomástól/-ig közlekednek. Szeged és Hódmezővásárhely között MÁVBUSZ-okkal utazhatnak. Due to reconstruction works, the TramTrain services run only between Szeged, vasútállomás and Szeged, Rókus vasútállomás, trains on the Szeged – Békéscsaba line operate only to/from Hódmezővásárhely. MÁVBUSZ services run between Szeged and Hódmezővásárhely.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v2_hirdetmeny_131_sg_hmvh_1209_10.pdf"
-  },
-  {
-   "line": "135",
-   "route": "Szeged – Hódmezővásárhely",
-   "startRaw": "2026. december 9.",
-   "endRaw": "2026. december 10.",
-   "start": "2026-12-09",
-   "end": "2026-12-10",
-   "desc": "Karbantartás miatt a TramTrain járatok csak Szeged, vasútállomás és Szeged, Rókus vasútállomás között, a békéscsabai személyvonatok csak Hódmezővásárhely állomástól/-ig közlekednek. Szeged és Hódmezővásárhely között MÁVBUSZ-okkal utazhatnak. Due to reconstruction works, the TramTrain services run only between Szeged, vasútállomás and Szeged, Rókus vasútállomás, trains on the Szeged – Békéscsaba line operate only to/from Hódmezővásárhely. MÁVBUSZ services run between Szeged and Hódmezővásárhely.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_135_sg_hmvh_1209_10.pdf"
   },
   {
    "line": "147",
