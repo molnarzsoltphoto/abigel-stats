@@ -1,5 +1,4 @@
 datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_db,legtobbet_keso,legtobbet_perc,tr_osszes,tr_kesik_db,tr_kesik_pct,tr_atlag_perc,tr_max_perc,tr_legtobbet_keso,tr_legtobbet_perc
-2026-10-12,02:48,15,2,37,66,13,1,0,1,7 RUTHENIA fast train,66,14,2,14,37,66,7 RUTHENIA fast train,66
 2026-10-13,04:45,335,14,18,102,319,11,2,1,7 RUTHENIA fast train,102,222,14,6,18,102,7 RUTHENIA fast train,102
 2026-10-14,02:42,11,2,60,109,9,1,0,1,7 RUTHENIA fast train,109,11,2,18,60,109,7 RUTHENIA fast train,109
 2026-10-15,02:10,8,2,13,13,6,2,0,0,2610 passenger train,13,8,2,25,13,13,2610 passenger train,13
@@ -59,3 +58,4 @@ datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_
 2026-12-09,08:15,724,89,10,45,631,79,10,0,600 NYÍRSÉG InterCity,45,349,82,23,10,45,600 NYÍRSÉG InterCity,45
 2026-12-10,12:02,517,65,14,102,449,53,10,2,463 KÁLMÁN IMRE EuroNight,102,256,61,24,15,102,463 KÁLMÁN IMRE EuroNight,102
 2026-12-11,13:13,516,68,14,177,447,54,13,1,463 KÁLMÁN IMRE EuroNight,177,266,64,24,14,177,463 KÁLMÁN IMRE EuroNight,177
+2026-12-12,13:33,503,75,14,80,427,58,14,3,904 BAKONY InterCity,80,268,65,24,15,80,904 BAKONY InterCity,80
