@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-11T15:59:42.432132+01:00",
+ "frissitve": "2026-12-12T10:30:35.138255+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -181,16 +181,6 @@
    "end": "2026-12-12",
    "desc": "Karbantartás miatt a Budapest – Újszász – Szolnok – Békéscsaba vonalon egyes vonatok módosított menetrend szerint közlekednek. Due to reconstruction works, certain trains on the Budapest – Újszász – Szolnok – Békéscsaba line run according to a modified timetable.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v7_hirdetmeny_80a_kobanya-kispest_1104-1212.pdf"
-  },
-  {
-   "line": "80a",
-   "route": "Aszód – Balassagyarmat",
-   "startRaw": "2026. november 30.",
-   "endRaw": "2026. december 11.",
-   "start": "2026-11-30",
-   "end": "2026-12-11",
-   "desc": "Karbantartási munkák miatt a személyvonatok helyett Aszód és Balassagyarmat között MÁVBUSZ-ok közlekednek. Due to reconstruction works, MÁVBUSZ services operate between Aszód and Balassagyarmat instead of local trains.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v2_hirdetmeny_80a_aszod_-_balassagyarmat_1130-1211.pdf"
   },
   {
    "line": "100",
