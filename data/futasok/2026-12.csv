@@ -6073,3 +6073,15 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-16,21:25,2358,2358 passenger train,személy,Budapest – Szob,70,Kismaros,-1
 2026-12-16,21:25,871,871 BALATON InterCity,IC,Budapest – Keszthely,29,Fonyód,0
 2026-12-16,21:25,32238,32238 passenger train,személy,Balassagyarmat – Vác,,Diósjenő,0
+2026-12-17,02:36,2909,2909 passenger train,személy,Budapest – Lajosmizse,142,Lajosmizse,0
+2026-12-17,02:36,6009,6009 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Ebes,0
+2026-12-17,02:36,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,0
+2026-12-17,02:36,346,346 DACIA fast train,IR,Bucureşti Nord – Wien Westbf,,Békéscsaba,0
+2026-12-17,02:36,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Szolnok,0
+2026-12-17,02:36,32419,32419 passenger train,személy,Fehérgyarmat – Zajta,,Rozsály,0
+2026-12-17,02:36,9929,9929 passenger train,személy,Győr – Sopron,8,Sopron,0
+2026-12-17,02:36,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,45
+2026-12-17,02:36,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,0
+2026-12-17,02:36,6020,6020 passenger train,személy,Budapest – Debrecen,100,Zugló,0
+2026-12-17,02:36,38319,38319 passenger train,személy,Kaposvár – Tab,,Somogymeggyes,1
+2026-12-17,02:36,39820,39820 passenger train,személy,Csorna – Szombathely,,Csorna,0
