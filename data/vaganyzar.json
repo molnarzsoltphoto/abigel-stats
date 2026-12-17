@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-17T13:58:04.480678+01:00",
+ "frissitve": "2026-12-17T23:01:33.652577+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -91,6 +91,16 @@
    "end": "2026-12-22",
    "desc": "Karbantartás miatt a Békéscsaba – Kötegyán – Vésztő vasútvonalon a vonatok menetrendje módosul, Kötegyán – Vésztő között MÁVBUSZ-ok közlekednek. Due to reconstruction, trains on the Békéscsaba – Kötegyán – Vésztő railway line run according to a modified timetable, MÁVBUSZ services operate between Kötegyán and Vésztő.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mb_128_okany_sarkadkeresztur_mehkerek_47972_0.pdf"
+  },
+  {
+   "line": "131a",
+   "route": "",
+   "startRaw": "2027. január 7.",
+   "endRaw": "2027. február 6.",
+   "start": "2027-01-07",
+   "end": "2027-02-06",
+   "desc": "Munkálatok miatt a TramTrain járatok a Bem utca megállóban nem állnak meg. Kimaradó állomás: Bem utca / Due to construction works, the TramTrain services skip Bem utca stop. Skipped stop: Bem utca.",
+   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/v1_hirdetmeny_131_bem_0107_0206.pdf"
   }
  ]
 }
