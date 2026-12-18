@@ -1,5 +1,4 @@
 datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_db,legtobbet_keso,legtobbet_perc,tr_osszes,tr_kesik_db,tr_kesik_pct,tr_atlag_perc,tr_max_perc,tr_legtobbet_keso,tr_legtobbet_perc
-2026-10-18,01:35,35,8,18,42,27,4,4,0,8 RUTHENIA fast train,42,22,6,27,22,42,8 RUTHENIA fast train,42
 2026-10-19,01:46,14,5,36,62,9,2,2,1,7 RUTHENIA fast train,62,13,4,31,30,62,7 RUTHENIA fast train,62
 2026-10-20,02:46,13,1,24,24,12,0,1,0,7 RUTHENIA fast train,24,13,1,8,24,24,7 RUTHENIA fast train,24
 2026-10-21,02:13,10,0,0,0,9,0,0,0,,0,8,0,0,0,0,,0
@@ -59,3 +58,4 @@ datum,ido,osszes,kesik_db,atlag_perc,max_perc,zold_db,sarga_db,narancs_db,piros_
 2026-12-15,17:50,698,115,16,116,583,81,28,6,143 TISZA - SZAMOS EuroCity,116,333,99,30,17,116,143 TISZA - SZAMOS EuroCity,116
 2026-12-16,11:39,529,74,12,60,451,59,15,0,H1212 HÉV,60,265,70,26,12,40,35732 passenger train,40
 2026-12-17,03:57,32,1,44,44,31,0,1,0,7 RUTHENIA fast train,44,24,1,4,44,44,7 RUTHENIA fast train,44
+2026-12-18,03:03,17,0,0,0,16,0,0,0,,0,7,0,0,0,0,,0
