@@ -8900,3 +8900,23 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-19,23:20,7238,7238 passenger train,személy,Szentes – Szolnok,130,Martfű,-1
 2026-12-19,23:20,32258,32258 passenger train,személy,Balassagyarmat – Vác,,Diósjenő,0
 2026-12-19,23:20,871,871 BALATON InterCity,IC,Budapest – Keszthely,29,Budapest-Déli,0
+2026-12-20,02:12,3100,3100 passenger train,személy,Budapest – Gödöllő,80a,Rákosliget,0
+2026-12-20,02:12,2080,2080 passenger train,személy,Budapest – Esztergom,2,Piliscsaba,0
+2026-12-20,02:12,2610,2610 passenger train,személy,Budapest – Szolnok,100a,Abony,0
+2026-12-20,02:12,2020,2020 passenger train,személy,Budapest – Esztergom,2,Budapest-Nyugati,0
+2026-12-20,02:12,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,35
+2026-12-20,02:12,4220,4220 passenger train,személy,Budapest – Dunaújváros,42,Dunaújváros,0
+2026-12-20,02:12,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,0
+2026-12-20,02:12,2900,2900 passenger train,személy,Budapest – Dabas,,Dabas,1
+2026-12-20,02:12,2500,2500 passenger train,személy,Budapest – Vác,70,Rákosrendező,2
+2026-12-20,02:12,4780,4780 passenger train,személy,Budapest – Székesfehérvár,30a,Dinnyés,0
+2026-12-20,02:12,38319,38319 passenger train,személy,Kaposvár – Tab,,Tab,0
+2026-12-20,02:12,2430,2430 passenger train,személy,Budapest – Vác,70,Dunakeszi-Gyártelep,0
+2026-12-20,02:12,4980,4980 passenger train,személy,Budapest – Győr,1,Alsógalla,0
+2026-12-20,02:12,2620,2620 passenger train,személy,Budapest – Szolnok,100a,Vecsés,4
+2026-12-20,02:12,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Debrecen,0
+2026-12-20,02:12,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,0
+2026-12-20,02:12,346,346 DACIA fast train,IR,Bucureşti Nord – Wien Westbf,,Lőkösháza,0
+2026-12-20,02:12,39830,39830 passenger train,személy,Hegyeshalom – Szombathely,,Hegyeshalom,0
+2026-12-20,02:12,8559,8559 passenger train,személy,Balatonszentgyörgy – Nagykanizsa,,Nagykanizsa,0
+2026-12-20,02:12,3612,3612 passenger train,személy,Budapest – Nagykáta,,Rákoshegy,5
