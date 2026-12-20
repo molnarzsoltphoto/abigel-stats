@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-19T22:14:15.780849+01:00",
+ "frissitve": "2026-12-20T05:55:36.517391+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -41,16 +41,6 @@
    "end": "2027-01-25",
    "desc": "A Németországban végzett pályafelújítási munkák miatt a HUNGÁRIA Railjet vonatok hétfői napokon rövidített útvonalon közlekednek. / Due to track reconstruction works in Germany, the HUNGARIA Railjet trains run on shortened route on mondays.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-70_tajekoztato_decin-berlin_261213-270125.pdf"
-  },
-  {
-   "line": "1",
-   "route": "",
-   "startRaw": "2026. december 19.",
-   "endRaw": "2026. december 19.",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "desc": "Az alábbi ADVENT EuroCity-vonatok nem közlekednek / The following ADVENT EuroCity trains are cancelled: Budapest-Déli (ind. / dep.: 8:15) ►Wien Hbf. [Bécs]; Wien Hbf. [Bécs] ► Budapest-Déli (érk. / arr.: 20:44)",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/20261219_advent_ec_1662-46_vaganyzari.pdf"
   },
   {
    "line": "30a",
