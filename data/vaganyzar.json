@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-20T22:33:43.074982+01:00",
+ "frissitve": "2026-12-21T06:34:11.895157+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -11,16 +11,6 @@
    "end": "2026-12-31",
    "desc": "További intézkedésig a 366/367 HARGITA InterCity-vonatok Budapest és Marosvásárhely közötti közvetlen kocsijai nem közlekednek. / Until further notice the direct carriages Between Budapest and Târgu Mureș of the HARGITA 366/367 InterCity trains are cancelled.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-40_tajekoztato_ic366-367_marosvasarhely_0.pdf"
-  },
-  {
-   "line": "0",
-   "route": "Hidasnémeti – Kassa",
-   "startRaw": "2026. október 5.",
-   "endRaw": "2026. december 20.",
-   "start": "2026-10-05",
-   "end": "2026-12-20",
-   "desc": "A Szlovákiában végzett karbantartás miatt egyes HERNÁD InterCity (184, 186, 188, 189, 191, 193) vonatok helyett Hidasnémeti és Kassa között vonatpótló autóbuszok közlekednek. / Due to track reconstruction works in Slovakia replacement buses will operate between Hidasnémeti and Košice instead of certain HERNÁD InterCity (184, 186, 188, 189, 191, 193) trains.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/tajekoztato_10-58_261005-1220_hidasnemeti-kassa_a4.pdf"
   },
   {
    "line": "0",
