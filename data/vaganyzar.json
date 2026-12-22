@@ -1,5 +1,5 @@
 {
- "frissitve": "2026-12-22T14:56:31.518318+01:00",
+ "frissitve": "2026-12-23T00:02:01.686116+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
   {
@@ -61,16 +61,6 @@
    "end": "2027-06-18",
    "desc": "Új nyomvonalat kap a 106-os vasútvonal: az új pálya megépítéséig Debrecen–Nagykereki között pótlóbuszok szállítják az utasokat. The 106 railway line will get a new route: until the new track is built, replacement buses operate between Debrecen and Nagykereki.",
    "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/hirdetmeny_106_20261213.pdf"
-  },
-  {
-   "line": "128",
-   "route": "Békéscsaba – Kötegyán – Vésztő",
-   "startRaw": "2026. december 13.",
-   "endRaw": "2026. december 22.",
-   "start": "2026-12-13",
-   "end": "2026-12-22",
-   "desc": "Karbantartás miatt a Békéscsaba – Kötegyán – Vésztő vasútvonalon a vonatok menetrendje módosul, Kötegyán – Vésztő között MÁVBUSZ-ok közlekednek. Due to reconstruction, trains on the Békéscsaba – Kötegyán – Vésztő railway line run according to a modified timetable, MÁVBUSZ services operate between Kötegyán and Vésztő.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/mb_128_okany_sarkadkeresztur_mehkerek_47972_0.pdf"
   },
   {
    "line": "131a",
