@@ -11740,3 +11740,262 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-23,04:13,2910,2910 passenger train,személy,Budapest – Táborfalva,,Zugló,1
 2026-12-23,04:13,3039,3039 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Kitérőgyár,0
 2026-12-23,04:13,32219,32219 passenger train,személy,Balassagyarmat – Vác,,Drégely,1
+2026-12-23,11:29,3214,3214 passenger train,személy,Pilisvörösvár – Rákos,2,Aranyvölgy,0
+2026-12-23,11:29,17804,17804 passenger train,személy,Kecskemét – Kiskunhalas,152,Kiskunhalas,0
+2026-12-23,11:29,5122,5122 passenger train,személy,Füzesabony – Nyíregyháza,,Miskolc-Tiszai,5
+2026-12-23,11:29,32415,32415 passenger train,személy,Fehérgyarmat – Záhony,,Vitka,2
+2026-12-23,11:29,9155,9155 passenger train,személy,Sopron – Szombathely,,Lövő,1
+2026-12-23,11:29,17805,17805 passenger train,személy,Kecskemét – Kiskunhalas,152,Városföld,7
+2026-12-23,11:29,9914,9914 passenger train,személy,Győr – Sopron,8,Szárföld,0
+2026-12-23,11:29,3435,3435 passenger train,személy,Budapest – Sülysáp,120a,Sülysáp,2
+2026-12-23,11:29,3524,3524 passenger train,személy,Kőbánya – Székesfehérvár,,Kőbánya-Kispest,0
+2026-12-23,11:29,38365,38365 passenger train,személy,Siófok – Tab,,Ádánd,0
+2026-12-23,11:29,6414,6414 passenger train,személy,Biharkeresztes – Püspökladány,,Püspökladány,0
+2026-12-23,11:29,525,525 ZEMPLÉN InterCity,IC,Miskolc – Sátoraljaújhely,,Miskolc-Tiszai,12
+2026-12-23,11:29,5245,5245 passenger train,személy,Szerencs – Sátoraljaújhely,,Olaszliszka-Tolcsva,5
+2026-12-23,11:29,7724,7724 passenger train,személy,Békéscsaba – Szeged,135,Szeged,0
+2026-12-23,11:29,36614,36614 passenger train,személy,Debrecen – Tiszalök,109,Józsa,2
+2026-12-23,11:29,75,75 CLAUDIOPOLIS - FOGARAS InterCity,IC,Budapest – Cluj Napoca,,Csárdaszállás,12
+2026-12-23,11:29,38214,38214 passenger train,személy,Sellye – Szentlőrinc,,Okorág-Kárászpuszta,1
+2026-12-23,11:29,8997,8997 PANNÓNIA InterRegio,IR,Pécs – Szombathely,17,Gelse,16
+2026-12-23,11:29,351,351 DRÁVA InterCity,IC,Budapest – Ljubljana,,Répcelak,3
+2026-12-23,11:29,9425,9425 passenger train,személy,Győr – Hegyeshalom,1,Hegyeshalom,0
+2026-12-23,11:29,992,992 SCARBANTIA InterCity,IC,Budapest – Sopron,8,Sopron,5
+2026-12-23,11:29,924,924 SAVARIA InterCity,IC,Budapest – Szombathely,20,Győr,2
+2026-12-23,11:29,3135,3135 passenger train,személy,Budapest – Gödöllő,80a,Pécel,2
+2026-12-23,11:29,7717,7717 passenger train,személy,Békéscsaba – Szeged,135,Orosháza,-1
+2026-12-23,11:29,7737,7737 passenger train,személy,Békéscsaba – Szeged,135,Szeged-Rókus,3
+2026-12-23,11:29,984,984 SCARBANTIA InterCity,IC,Budapest – Sopron,8,Budapest-Kelenföld,0
+2026-12-23,11:29,937,937 SAVARIA InterCity,IC,Budapest – Szombathely,20,Budapest-Kelenföld,18
+2026-12-23,11:29,985,985 SCARBANTIA InterCity,IC,Budapest – Sopron,8,Komárom,2
+2026-12-23,11:29,687,687 SZAMOS EuroCity,IC,Baia Mare – Wien Westbf,,Debrecen,0
+2026-12-23,11:29,78,78 MUNTENIA InterCity,IC,Budapest – Bucureşti Nord,,Szolnok,0
+2026-12-23,11:29,34,34 LATORCA InterCity,IC,Budapest – Chop,,Záhony,9
+2026-12-23,11:29,6247,6247 passenger train,személy,Debrecen – Záhony,,Nyíregyháza,0
+2026-12-23,11:29,36315,36315 passenger train,személy,Mátészalka – Tiborszállás,115,Nagyecsed,1
+2026-12-23,11:29,9715,9715 passenger train,személy,Balatonfüred – Székesfehérvár,,Székesfehérvár,0
+2026-12-23,11:29,845,845 TÓPART InterCity,IC,Budapest – Nagykanizsa,30,Zalaszentjakab,6
+2026-12-23,11:29,4275,4275 passenger train,személy,Budapest – Dunaújváros,42,Dunaújváros,0
+2026-12-23,11:29,6107,6107 CÍVIS InterRegio,IR,Budapest – Nyíregyháza,100,Abony,3
+2026-12-23,11:29,269,269 railjet xpress,IC,Budapest – Wien Hbf,,Tatabánya,2
+2026-12-23,11:29,5335,5335 passenger train,személy,Hidasnémeti – Miskolc,,Novajidrány,0
+2026-12-23,11:29,37614,37614 passenger train,személy,Békéscsaba – Vésztő,128,Békéscsaba,0
+2026-12-23,11:29,7313,7313 passenger train,személy,Subotica – Szeged,,Röszke,3
+2026-12-23,11:29,4947,4947 passenger train,személy,Budapest – Győr,1,Budapest-Kelenföld,5
+2026-12-23,11:29,812,812 MECSEK InterCity,IC,Budapest – Pécs,40,Dombóvár,9
+2026-12-23,11:29,4915,4915 passenger train,személy,Budapest – Győr,1,Tata,3
+2026-12-23,11:29,38615,38615 passenger train,személy,Dombóvár – Komló,,Magyarszék,1
+2026-12-23,11:29,37322,37322 passenger train,személy,Mezőhegyes – Mezőtúr,125,Halászlak,10
+2026-12-23,11:29,2924,2924 passenger train,személy,Budapest – Lajosmizse,142,Kőbánya alsó,0
+2026-12-23,11:29,545,545 AGRIA InterRegio,IR,Budapest – Eger,87,Füzesabony,-1
+2026-12-23,11:29,604,604 NYÍRSÉG InterCity,IC,Budapest – Nyíregyháza,100,Kőbánya-Kispest,1
+2026-12-23,11:29,617,617 NYÍRSÉG InterCity,IC,Budapest – Záhony,100,Cegléd,3
+2026-12-23,11:29,34915,34915 passenger train,személy,Komárom – Székesfehérvár,5,Székesfehérvár,4
+2026-12-23,11:29,4274,4274 passenger train,személy,Budapest – Dunaújváros,42,Érd felső,0
+2026-12-23,11:29,4414,4414 passenger train,személy,Budapest – Oroszlány,12,Bicske alsó,6
+2026-12-23,11:29,8114,8114 passenger train,személy,Magyarbóly – Pécs,,Vokány,7
+2026-12-23,11:29,39514,39514 passenger train,személy,Győr – Veszprém,11,Porva-Csesznek,3
+2026-12-23,11:29,704,704 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Cegléd,1
+2026-12-23,11:29,37315,37315 passenger train,személy,Mezőhegyes – Mezőtúr,125,Mezőhegyes,0
+2026-12-23,11:29,805,805 MECSEK InterCity,IC,Budapest – Pécs,40,Szentlőrinc,1
+2026-12-23,11:29,817,817 MECSEK InterCity,IC,Budapest – Pécs,40,Budapest-Kelenföld,9
+2026-12-23,11:29,544,544 AGRIA InterRegio,IR,Budapest – Eger,87,Máriabesnyő,0
+2026-12-23,11:29,39527,39527 passenger train,személy,Győr – Veszprém,11,Győrszabadhegy,3
+2026-12-23,11:29,8802,8802 HELIKON InterRegio,IR,Celldömölk – Pécs,,Jánosháza,12
+2026-12-23,11:29,6614,6614 passenger train,személy,Debrecen – Füzesabony,108,Debrecen,0
+2026-12-23,11:29,2825,2825 passenger train,személy,Budapest – Cegléd,100a,Cegléd,0
+2026-12-23,11:29,8014,8014 passenger train,személy,Budapest – Dombóvár,40,Dunai Finomító,0
+2026-12-23,11:29,32414,32414 passenger train,személy,Fehérgyarmat – Mátészalka,,Tunyogmatolcs,0
+2026-12-23,11:29,3025,3025 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Hatvan,0
+2026-12-23,11:29,3277,3277 passenger train,személy,Pilisvörösvár – Rákos,2,Solymár,0
+2026-12-23,11:29,6814,6814 passenger train,személy,Debrecen – Valea lui Mihai,,Vámospércs,3
+2026-12-23,11:29,39924,39924 passenger train,személy,Kőszeg – Szombathely,,Kőszegfalva,2
+2026-12-23,11:29,2914,2914 passenger train,személy,Budapest – Lajosmizse,142,Inárcs-Kakucs,10
+2026-12-23,11:29,35022,35022 passenger train,személy,Miskolc – Tiszaújváros,,Tiszaújváros,0
+2026-12-23,11:29,361,361 passenger train,személy,Oradea – Püspökladány,,Biharkeresztes,-1
+2026-12-23,11:29,185,185 HERNÁD - ZEMPLÉN InterCity,IC,Budapest – Kosice,90,Miskolc-Tiszai,4
+2026-12-23,11:29,3515,3515 passenger train,személy,Kőbánya – Székesfehérvár,,Ferencváros,5
+2026-12-23,11:29,3525,3525 passenger train,személy,Kőbánya – Székesfehérvár,,Agárd,0
+2026-12-23,11:29,2045,2045 passenger train,személy,Budapest – Esztergom,2,Esztergom,0
+2026-12-23,11:29,9915,9915 passenger train,személy,Győr – Sopron,8,Sopron,0
+2026-12-23,11:29,905,905 BAKONY InterCity,IC,Budapest – Szombathely,20,Boba,8
+2026-12-23,11:29,9215,9215 passenger train,személy,Celldömölk – Győr,,Szerecseny,10
+2026-12-23,11:29,904,904 BAKONY InterCity,IC,Budapest – Szombathely,20,Veszprém,4
+2026-12-23,11:29,35215,35215 passenger train,személy,Abaújszántó – Szerencs,,Mád,2
+2026-12-23,11:29,5015,5015 passenger train,személy,Füzesabony – Szerencs,,Nyékládháza,1
+2026-12-23,11:29,747,747 BÉKÉS InterCity,IC,Budapest – Lőkösháza,120,Murony,-1
+2026-12-23,11:29,6215,6215 passenger train,személy,Debrecen – Záhony,,Kisvárda,0
+2026-12-23,11:29,562,562 TOKAJ InterCity,IC,IC TOKAJ,,Miskolc-Tiszai,3
+2026-12-23,11:29,6077,6077 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Kőbánya-Kispest,13
+2026-12-23,11:29,6097,6097 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Kisújszállás,0
+2026-12-23,11:29,3014,3014 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Vámosgyörk,0
+2026-12-23,11:29,7897,7897 passenger train,személy,Baja – Kiskunhalas,154,Bácsbokod-Bácsborsód,0
+2026-12-23,11:29,9607,9607 HELIKON InterRegio,IR,Győr – Kaposvár,,Tapolca,12
+2026-12-23,11:29,6087,6087 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2026-12-23,11:29,9605,9605 HELIKON InterRegio,IR,Győr – Kaposvár,,Gyömöre-Tét,0
+2026-12-23,11:29,8285,8285 passenger train,személy,Kaposvár – Somogyszob,,Kaposvár,0
+2026-12-23,11:29,2515,2515 passenger train,személy,Budapest – Vác,70,Fót,0
+2026-12-23,11:29,8304,8304 GEMENC InterRegio,IR,Baja – Székesfehérvár,154,Vajta,12
+2026-12-23,11:29,35714,35714 passenger train,személy,Szolnok – Vámosgyörk,,Jászapáti,9
+2026-12-23,11:29,184,184 HERNÁD InterCity,IC,Budapest – Kosice,90,Novajidrány,6
+2026-12-23,11:29,146,146 TISZA - SZAMOS EuroCity,IC,Chop – Wien Westbf,,Debrecen,17
+2026-12-23,11:29,522,522 ZEMPLÉN InterCity,IC,Miskolc – Sátoraljaújhely,,Olaszliszka-Tolcsva,4
+2026-12-23,11:29,37115,37115 passenger train,személy,Kecskemét – Szolnok,,Szikra,5
+2026-12-23,11:29,2424,2424 passenger train,személy,Budapest – Vác,70,Vác,3
+2026-12-23,11:29,5147,5147 passenger train,személy,Füzesabony – Nyíregyháza,,Nyíregyháza,0
+2026-12-23,11:29,5134,5134 passenger train,személy,Füzesabony – Nyíregyháza,,Füzesabony,0
+2026-12-23,11:29,352,352 MURA InterCity,IC,Budapest – Graz Hbf,,Egyházasrádóc,7
+2026-12-23,11:29,35415,35415 passenger train,személy,Miskolc – Tornanádaska,,Jósvafő-Aggtelek,2
+2026-12-23,11:29,865,865 BALATON InterCity,IC,Budapest – Keszthely,29,Balatonboglár,0
+2026-12-23,11:29,2735,2735 passenger train,személy,Budapest – Monor,100a,Ferihegy,1
+2026-12-23,11:29,8202,8202 passenger train,személy,Dombóvár – Gyékényes,41,Beleg,1
+2026-12-23,11:29,3314,3314 passenger train,személy,Budapest – Szolnok,100a,Tápiógyörgye,2
+2026-12-23,11:29,3315,3315 passenger train,személy,Budapest – Szolnok,100a,Rákos,1
+2026-12-23,11:29,4415,4415 passenger train,személy,Budapest – Oroszlány,12,Szár,8
+2026-12-23,11:29,34127,34127 passenger train,személy,Pusztaszabolcs – Székesfehérvár,,Seregélyes,0
+2026-12-23,11:29,37114,37114 passenger train,személy,Kecskemét – Szolnok,,Kerekdomb,7
+2026-12-23,11:29,3124,3124 passenger train,személy,Budapest – Gödöllő,80a,Akadémiaújtelep,7
+2026-12-23,11:29,9704,9704 fast train,IR,Budapest – Tapolca,29,Székesfehérvár,6
+2026-12-23,11:29,9792,9792 fast train,IR,Budapest – Tapolca,29,Balatonakali-Dörgicse,4
+2026-12-23,11:29,9714,9714 passenger train,személy,Balatonfüred – Székesfehérvár,,Balatonalmádi,0
+2026-12-23,11:29,34914,34914 passenger train,személy,Komárom – Székesfehérvár,5,Nagyigmánd-Bábolna,4
+2026-12-23,11:29,38815,38815 passenger train,személy,Mohács – Villány,,Mohács,0
+2026-12-23,11:29,6315,6315 passenger train,személy,Debrecen – Mátészalka,,Nyírbátor,-1
+2026-12-23,11:29,9705,9705 fast train,IR,Budapest – Tapolca,29,Tapolca,0
+2026-12-23,11:29,9797,9797 fast train,IR,Budapest – Tapolca,29,Balatonkenese,0
+2026-12-23,11:29,3325,3325 passenger train,személy,Budapest – Szolnok,100a,Tápiógyörgye,1
+2026-12-23,11:29,141,141 AVALA EuroCity,IC,Budapest – Wien Westbf,,Budapest-Keleti,8
+2026-12-23,11:29,36115,36115 passenger train,személy,Mátészalka – Nyíregyháza,,Kállósemjén,0
+2026-12-23,11:29,246,246 CITADELLA InterCity,IC,Budapest – Ljubljana,,Ajka,26
+2026-12-23,11:29,36615,36615 passenger train,személy,Debrecen – Tiszalök,109,Tiszalök,0
+2026-12-23,11:29,3514,3514 passenger train,személy,Kőbánya – Székesfehérvár,,Agárd,0
+2026-12-23,11:29,8905,8905 PANNÓNIA InterRegio,IR,Pécs – Szombathely,17,Barcs,8
+2026-12-23,11:29,3125,3125 passenger train,személy,Budapest – Gödöllő,80a,Budapest-Keleti,2
+2026-12-23,11:29,2524,2524 passenger train,személy,Budapest – Vác,70,Fót,-1
+2026-12-23,11:29,37417,37417 passenger train,személy,Kiskunfélegyháza – Szentes,,Városi park,13
+2026-12-23,11:29,8904,8904 PANNÓNIA InterRegio,IR,Pécs – Szombathely,17,Sorkifalud,14
+2026-12-23,11:29,142,142 LISZT FERENC EuroCity,IC,Budapest – Wien Westbf,,Tatabánya,6
+2026-12-23,11:29,3424,3424 passenger train,személy,Budapest – Sülysáp,120a,Mende,2
+2026-12-23,11:29,37022,37022 passenger train,személy,Békéscsaba – Mezőhegyes,,Kétegyháza,3
+2026-12-23,11:29,8804,8804 HELIKON InterRegio,IR,Celldömölk – Pécs,,Alsóbélatelep,0
+2026-12-23,11:29,6214,6214 passenger train,személy,Debrecen – Záhony,,Debrecen,0
+2026-12-23,11:29,8054,8054 passenger train,személy,Dombóvár – Pécs,40,Pécs,-2
+2026-12-23,11:29,6082,6082 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Kisújszállás,5
+2026-12-23,11:29,8954,8954 passenger train,személy,Barcs – Pécs,,Barcs,0
+2026-12-23,11:29,2534,2534 passenger train,személy,Budapest – Vác,70,Budapest-Nyugati,0
+2026-12-23,11:29,8902,8902 PANNÓNIA InterRegio,IR,Pécs – Szombathely,17,Pécs,0
+2026-12-23,11:29,8992,8992 PANNÓNIA InterRegio,IR,Pécs – Szombathely,17,Őrtilos,13
+2026-12-23,11:29,6314,6314 passenger train,személy,Debrecen – Mátészalka,,Dombostanya,1
+2026-12-23,11:29,967,967 GÖCSEJ InterCity,IC,Budapest – Zalaegerszeg,25,Veszprém,22
+2026-12-23,11:29,705,705 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Kiskunfélegyháza,6
+2026-12-23,11:29,715,715 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Szeged,0
+2026-12-23,11:29,2942,2942 passenger train,személy,Budapest – Lajosmizse,142,Felsőlajos,18
+2026-12-23,11:29,5414,5414 passenger train,személy,Miskolc – Ózd,,Bánréve,1
+2026-12-23,11:29,5502,5502 AGRIA InterRegio,IR,Budapest – Eger,87,Kál-Kápolna,3
+2026-12-23,11:29,2024,2024 passenger train,személy,Budapest – Esztergom,2,Piliscsaba,0
+2026-12-23,11:29,4325,4325 passenger train,személy,Budapest – Százhalombatta,,Budapest-Kelenföld,0
+2026-12-23,11:29,7407,7407 BÉKÉS InterCity,IC,Budapest – Lőkösháza,120,Budapest-Keleti,8
+2026-12-23,11:29,742,742 BÉKÉS InterCity,IC,Budapest – Lőkösháza,120,Szolnok,2
+2026-12-23,11:29,186,186 HERNÁD - ZEMPLÉN InterCity,IC,Budapest – Kosice,90,Mezőkövesd,4
+2026-12-23,11:29,36027,36027 passenger train,személy,Nyíregyháza – Vásárosnamény,,Nyíregyháza,-1
+2026-12-23,11:29,36022,36022 passenger train,személy,Nyíregyháza – Vásárosnamény,,Vásárosnamény külső,2
+2026-12-23,11:29,605,605 NYÍRSÉG InterCity,IC,Budapest – Nyíregyháza,100,Nyíregyháza,0
+2026-12-23,11:29,2315,2315 passenger train,személy,Budapest – Szob,70,Vác,2
+2026-12-23,11:29,35414,35414 passenger train,személy,Miskolc – Tornanádaska,,Edelény alsó,0
+2026-12-23,11:29,2435,2435 passenger train,személy,Budapest – Vác,70,Dunakeszi alsó,0
+2026-12-23,11:29,37525,37525 passenger train,személy,Gyoma – Vésztő,,Dévaványa,10
+2026-12-23,11:29,62,62 railjet xpress,IC,Miskolc – München Hbf,,Mosonmagyaróvár,5
+2026-12-23,11:29,37715,37715 passenger train,személy,Püspökladány – Szeghalom,,Püspökladány,0
+2026-12-23,11:29,9815,9815 passenger train,személy,Szombathely – Zalaegerszeg,,Püspökmolnári,0
+2026-12-23,11:29,4914,4914 passenger train,személy,Budapest – Győr,1,Szár,28
+2026-12-23,11:29,4924,4924 passenger train,személy,Budapest – Győr,1,Budapest-Déli,2
+2026-12-23,11:29,3267,3267 passenger train,személy,Pilisvörösvár – Rákos,2,Rákos,2
+2026-12-23,11:29,2824,2824 passenger train,személy,Budapest – Cegléd,100a,Monor,1
+2026-12-23,11:29,5507,5507 AGRIA InterRegio,IR,Budapest – Eger,87,Bag,3
+2026-12-23,11:29,3875,3875 passenger train,személy,Budapest – Tárnok,,Tárnok,0
+2026-12-23,11:29,39014,39014 passenger train,személy,Rédics – Zalaegerszeg,,Lenti,9
+2026-12-23,11:29,3324,3324 passenger train,személy,Budapest – Szolnok,100a,Rákos,2
+2026-12-23,11:29,7237,7237 passenger train,személy,Szentes – Szolnok,130,Martfű,0
+2026-12-23,11:29,2034,2034 passenger train,személy,Budapest – Esztergom,2,Újpest,2
+2026-12-23,11:29,5844,5844 passenger train,személy,Hatvan – Somoskőújfalu,81,Apc-Zagyvaszántó,1
+2026-12-23,11:29,5814,5814 passenger train,személy,Hatvan – Somoskőújfalu,81,Zagyvapálfalva,3
+2026-12-23,11:29,37514,37514 passenger train,személy,Gyoma – Vésztő,,Szeghalom,0
+2026-12-23,11:29,9035,9035 passenger train,személy,Celldömölk – Szombathely,20,Szombathely,0
+2026-12-23,11:29,907,907 BAKONY InterCity,IC,Budapest – Szombathely,20,Székesfehérvár,16
+2026-12-23,11:29,36532,36532 passenger train,személy,Kisújszállás – Kál,,Kenderes,11
+2026-12-23,11:29,4515,4515 passenger train,személy,Budapest – Székesfehérvár,30a,Érd alsó,0
+2026-12-23,11:29,375,375 MAROS InterCity,IC,Budapest – Arad,,Szolnok,1
+2026-12-23,11:29,612,612 NYÍRSÉG InterCity,IC,Budapest – Záhony,100,Püspökladány,18
+2026-12-23,11:29,5845,5845 passenger train,személy,Hatvan – Somoskőújfalu,81,Salgótarján külső,0
+2026-12-23,11:29,5815,5815 passenger train,személy,Hatvan – Somoskőújfalu,81,Apc-Zagyvaszántó,4
+2026-12-23,11:29,6232,6232 passenger train,személy,Nyíregyháza – Záhony,100,Kisvárda,0
+2026-12-23,11:29,2947,2947 passenger train,személy,Budapest – Lajosmizse,142,Felsőpakony,41
+2026-12-23,11:29,7232,7232 passenger train,személy,Szentes – Szolnok,130,Bagimajor,7
+2026-12-23,11:29,9602,9602 HELIKON InterRegio,IR,Celldömölk – Győr,,Celldömölk,0
+2026-12-23,11:29,8015,8015 passenger train,személy,Budapest – Dombóvár,40,Rétszilas,9
+2026-12-23,11:29,3434,3434 passenger train,személy,Budapest – Sülysáp,120a,Kőbánya felső,3
+2026-12-23,11:29,36527,36527 passenger train,személy,Kisújszállás – Kál,,Kál-Kápolna,14
+2026-12-23,11:29,6647,6647 passenger train,személy,Debrecen – Füzesabony,108,Debrecen,0
+2026-12-23,11:29,2834,2834 passenger train,személy,Budapest – Cegléd,100a,Budapest-Nyugati,0
+2026-12-23,11:29,4524,4524 passenger train,személy,Budapest – Székesfehérvár,30a,Érd alsó,4
+2026-12-23,11:29,9694,9694 HELIKON InterRegio,IR,Győr – Kaposvár,,Kaposvár,0
+2026-12-23,11:29,8022,8022 passenger train,személy,Budapest – Dombóvár,40,Csibrák,0
+2026-12-23,11:29,183,183 HERNÁD InterCity,IC,Budapest – Kosice,90,Budapest-Keleti,2
+2026-12-23,11:29,8714,8714 passenger train,személy,Siófok – Székesfehérvár,,Balatonaliga,0
+2026-12-23,11:29,32924,32924 passenger train,személy,Esztergom – Komárom,,Esztergom,0
+2026-12-23,11:29,32914,32914 passenger train,személy,Esztergom – Süttő,,Piszke,2
+2026-12-23,11:29,19697,19697 HELIKON InterRegio,IR,Győr – Pécs,,Osztopán,7
+2026-12-23,11:29,4525,4525 passenger train,személy,Budapest – Székesfehérvár,30a,Székesfehérvár,0
+2026-12-23,11:29,7712,7712 passenger train,személy,Békéscsaba – Szeged,135,Orosháza,2
+2026-12-23,11:29,35715,35715 passenger train,személy,Szolnok – Vámosgyörk,,Szellőhát,6
+2026-12-23,11:29,3425,3425 passenger train,személy,Budapest – Sülysáp,120a,Rákos,0
+2026-12-23,11:29,2744,2744 passenger train,személy,Budapest – Monor,100a,Budapest-Nyugati,0
+2026-12-23,11:29,8055,8055 passenger train,személy,Dombóvár – Pécs,40,Godisa,0
+2026-12-23,11:29,2745,2745 passenger train,személy,Budapest – Monor,100a,Monor,5
+2026-12-23,11:29,6092,6092 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Cegléd,6
+2026-12-23,11:29,5127,5127 passenger train,személy,Füzesabony – Nyíregyháza,,Tarcal,-2
+2026-12-23,11:29,582,582 TOKAJ InterCity,IC,IC TOKAJ,,Ferihegy,20
+2026-12-23,11:29,9214,9214 passenger train,személy,Celldömölk – Győr,,Vinár,9
+2026-12-23,11:29,34714,34714 passenger train,személy,Dunaújváros – Simontornya,,Rétszilas,-1
+2026-12-23,11:29,6004,6004 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Zugló,0
+2026-12-23,11:29,7242,7242 passenger train,személy,Hódmezővásárhely – Szentes,,Hódmezővásárhelyi Népkert,1
+2026-12-23,11:29,564,564 TOKAJ InterCity,IC,IC TOKAJ,,Hatvan,0
+2026-12-23,11:29,37312,37312 passenger train,személy,Mezőhegyes – Mezőtúr,125,Mezőhegyes,0
+2026-12-23,11:29,2025,2025 passenger train,személy,Budapest – Esztergom,2,Újpest,0
+2026-12-23,11:29,560,560 TOKAJ InterCity,IC,IC TOKAJ,,Püspökladány,10
+2026-12-23,11:29,2035,2035 passenger train,személy,Budapest – Esztergom,2,Magdolnavölgy,1
+2026-12-23,11:29,857,857 TÓPART InterCity,IC,Budapest – Nagykanizsa,30,Székesfehérvár,0
+2026-12-23,11:29,654,654 TOKAJ InterCity,IC,IC TOKAJ,,Szolnok,6
+2026-12-23,11:29,32935,32935 passenger train,személy,Esztergom – Komárom,,Komárom,0
+2026-12-23,11:29,6242,6242 passenger train,személy,Debrecen – Záhony,,Nyíregyháza,0
+2026-12-23,11:29,9164,9164 passenger train,személy,Sopron – Szombathely,,Lövő,-1
+2026-12-23,11:29,652,652 TOKAJ InterCity,IC,IC TOKAJ,,Nyíregyháza,9
+2026-12-23,11:29,5715,5715 passenger train,személy,Hatvan – Szolnok,,Pusztamonostor,1
+2026-12-23,11:29,8217,8217 passenger train,személy,Dombóvár – Gyékényes,41,Nagyberki,0
+2026-12-23,11:29,2915,2915 passenger train,személy,Budapest – Lajosmizse,142,Gyón,17
+2026-12-23,11:29,650,650 TOKAJ InterCity,IC,IC TOKAJ,,Hatvan,0
+2026-12-23,11:29,9555,9555 passenger train,személy,Zalaegerszeg – Őriszentpéter,,Zalaszentgyörgy,0
+2026-12-23,11:29,2815,2815 passenger train,személy,Budapest – Cegléd,100a,Pilis,15
+2026-12-23,11:29,2734,2734 passenger train,személy,Budapest – Monor,100a,Szemeretelep,0
+2026-12-23,11:29,8317,8317 GEMENC InterRegio,IR,Baja – Székesfehérvár,154,Belsőbáránd,11
+2026-12-23,11:29,2324,2324 passenger train,személy,Budapest – Szob,70,Vác,0
+2026-12-23,11:29,9034,9034 passenger train,személy,Celldömölk – Szombathely,20,Celldömölk,0
+2026-12-23,11:29,864,864 BALATON InterCity,IC,Budapest – Keszthely,29,Siófok,0
+2026-12-23,11:29,844,844 TÓPART InterCity,IC,Budapest – Nagykanizsa,30,Budapest-Déli,0
+2026-12-23,11:29,852,852 TÓPART InterCity,IC,Budapest – Nagykanizsa,30,Balatonboglár,0
+2026-12-23,11:29,4125,4125 passenger train,személy,Budapest – Pusztaszabolcs,40a,Dunai Finomító,0
+2026-12-23,11:29,8305,8305 GEMENC InterRegio,IR,Baja – Székesfehérvár,154,Alsónyék,2
+2026-12-23,11:29,4205,4205 passenger train,személy,Budapest – Dunaújváros,42,Budapest-Kelenföld,0
+2026-12-23,11:29,2434,2434 passenger train,személy,Budapest – Vác,70,Rákospalota-Újpest,0
+2026-12-23,11:29,727,727 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Budapest-Nyugati,21
+2026-12-23,11:29,737,737 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Ferihegy,4
+2026-12-23,11:29,38344,38344 passenger train,személy,Kaposvár – Kisbárapáti,,Kisbárapáti,2
+2026-12-23,11:29,954,954 GÖCSEJ InterCity,IC,Budapest – Zalaegerszeg,25,Székesfehérvár,5
+2026-12-23,11:29,3024,3024 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Budapest-Keleti,0
+2026-12-23,11:29,9515,9515 passenger train,személy,Celldömölk – Zalaegerszeg,,Zalaszentiván,2
+2026-12-23,11:29,3134,3134 passenger train,személy,Budapest – Gödöllő,80a,Budapest-Keleti,0
+2026-12-23,11:29,732,732 NAPFÉNY InterCity,IC,Budapest – Szeged,140,Kiskunfélegyháza,12
+2026-12-23,11:29,37327,37327 passenger train,személy,Mezőhegyes – Mezőtúr,125,Szarvas,0
+2026-12-23,11:29,4324,4324 passenger train,személy,Budapest – Százhalombatta,,Budapest-Kelenföld,1
+2026-12-23,11:29,3015,3015 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Budapest-Keleti,0
+2026-12-23,11:29,32225,32225 passenger train,személy,Balassagyarmat – Vác,,Ipolyszög,0
