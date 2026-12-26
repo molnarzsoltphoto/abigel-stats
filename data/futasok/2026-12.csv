@@ -13862,3 +13862,30 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-25,22:54,7238,7238 passenger train,személy,Szentes – Szolnok,130,Szajol,1
 2026-12-25,22:54,32258,32258 passenger train,személy,Balassagyarmat – Vác,,Magyarkút,0
 2026-12-25,22:54,871,871 BALATON InterCity,IC,Budapest – Keszthely,29,Budapest-Kelenföld,0
+2026-12-26,03:10,2909,2909 passenger train,személy,Budapest – Lajosmizse,142,Gyón,0
+2026-12-26,03:10,5119,5119 passenger train,személy,Miskolc – Nyíregyháza,80,Nyírtelek,-1
+2026-12-26,03:10,5819,5819 passenger train,személy,Hatvan – Somoskőújfalu,81,Salgótarján,0
+2026-12-26,03:10,6019,6019 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2026-12-26,03:10,2619,2619 passenger train,személy,Budapest – Szolnok,100a,Abony,0
+2026-12-26,03:10,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Szolnok,1
+2026-12-26,03:10,35419,35419 passenger train,személy,Miskolc – Tornanádaska,,Tornanádaska,0
+2026-12-26,03:10,5719,5719 passenger train,személy,Hatvan – Szolnok,,Szolnok,0
+2026-12-26,03:10,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,0
+2026-12-26,03:10,8029,8029 passenger train,személy,Budapest – Pincehely,,Simontornya,0
+2026-12-26,03:10,50347,50347 DACIA - RUTHENIA fast train,IR,Chop – Wien Westbf,,Záhony,0
+2026-12-26,03:10,6020,6020 passenger train,személy,Budapest – Debrecen,100,Üllő,0
+2026-12-26,03:10,3319,3319 passenger train,személy,Budapest – Szolnok,100a,Zagyvarékas,3
+2026-12-26,03:10,6319,6319 passenger train,személy,Debrecen – Mátészalka,,Nyírmeggyes,0
+2026-12-26,03:10,37710,37710 passenger train,személy,Püspökladány – Vésztő,,Szeghalom,0
+2026-12-26,03:10,38319,38319 passenger train,személy,Kaposvár – Tab,,Andocs,0
+2026-12-26,03:10,36019,36019 passenger train,személy,Nyíregyháza – Vásárosnamény,,Vásárosnamény külső,0
+2026-12-26,03:10,6009,6009 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Karcag,0
+2026-12-26,03:10,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Szolnok,0
+2026-12-26,03:10,40347,40347 DACIA - RUTHENIA fast train,IR,Kyiv – Wien Westbf,,Záhony,0
+2026-12-26,03:10,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Záhony,0
+2026-12-26,03:10,346,346 DACIA fast train,IR,Bucureşti Nord – Wien Westbf,,Szolnok,0
+2026-12-26,03:10,32419,32419 passenger train,személy,Fehérgyarmat – Zajta,,Kisszekeres,0
+2026-12-26,03:10,36319,36319 passenger train,személy,Mátészalka – Tiborszállás,115,Mátészalka,0
+2026-12-26,03:10,4719,4719 passenger train,személy,Budapest – Székesfehérvár,30a,Székesfehérvár,0
+2026-12-26,03:10,4910,4910 passenger train,személy,Budapest – Győr,1,Budapest-Déli,0
+2026-12-26,03:10,32410,32410 passenger train,személy,Fehérgyarmat – Mátészalka,,Kocsord,0
