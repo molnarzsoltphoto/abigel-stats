@@ -16763,3 +16763,46 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-29,18:50,38356,38356 passenger train,személy,Kaposvár – Mernye,,Toponár,0
 2026-12-29,18:50,2711,2711 passenger train,személy,Budapest – Monor,100a,Zugló,8
 2026-12-29,18:50,2418,2418 passenger train,személy,Budapest – Vác,70,Sződ-Sződliget,1
+2026-12-30,00:23,4148,4148 passenger train,személy,Budapest – Pusztaszabolcs,40a,Százhalombatta,0
+2026-12-30,00:23,4810,4810 passenger train,személy,Budapest – Komárom,,Budapest-Déli,0
+2026-12-30,00:23,2398,2398 passenger train,személy,Budapest – Szob,70,Sződ-Sződliget,0
+2026-12-30,00:23,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Szolnok,1
+2026-12-30,00:23,9159,9159 passenger train,személy,Sopron – Szombathely,,Szombathely,0
+2026-12-30,00:23,261,261 railjet xpress,IC,Budapest – München Hbf,,Budapest-Keleti,10
+2026-12-30,00:23,9468,9468 passenger train,személy,Győr – Hegyeshalom,1,Hegyeshalom,2
+2026-12-30,00:23,5008,5008 fast train,IR,Budapest – Miskolc,80,Nyékládháza,2
+2026-12-30,00:23,7028,7028 fast train,IR,Budapest – Szeged,140,Kistelek,2
+2026-12-30,00:23,2958,2958 passenger train,személy,Budapest – Lajosmizse,142,Felsőlajos,0
+2026-12-30,00:23,4770,4770 passenger train,személy,Budapest – Székesfehérvár,30a,Budapest-Déli,0
+2026-12-30,00:23,2010,2010 passenger train,személy,Budapest – Esztergom,2,Budapest-Nyugati,0
+2026-12-30,00:23,347,347 DACIA - RUTHENIA fast train,IR,Bucureşti Nord – Wien Westbf,,Békéscsaba,7
+2026-12-30,00:23,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,5
+2026-12-30,00:23,2510,2510 passenger train,személy,Budapest – Vác,70,Istvántelek,2
+2026-12-30,00:23,3378,3378 passenger train,személy,Budapest – Szolnok,100a,Újszász,0
+2026-12-30,00:23,3388,3388 passenger train,személy,Budapest – Szolnok,100a,Maglódi nyaraló,3
+2026-12-30,00:23,6088,6088 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2026-12-30,00:23,36028,36028 passenger train,személy,Nyíregyháza – Vásárosnamény,,Vásárosnamény külső,2
+2026-12-30,00:23,3610,3610 passenger train,személy,Budapest – Nagykáta,,Budapest-Keleti,0
+2026-12-30,00:23,6338,6338 passenger train,személy,Debrecen – Mátészalka,,Hodász,8
+2026-12-30,00:23,2621,2621 passenger train,személy,Budapest – Szolnok,100a,Zugló,1
+2026-12-30,00:23,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Debrecen,9
+2026-12-30,00:23,5338,5338 passenger train,személy,Hidasnémeti – Miskolc,,Hidasnémeti,9
+2026-12-30,00:23,3068,3068 passenger train,személy,Budapest – Hatvan,80,Rákoscsaba,3
+2026-12-30,00:23,9369,9369 passenger train,személy,Győr – Tatabánya,,Nagyszentjános,2
+2026-12-30,00:23,6098,6098 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Fegyvernek-Örményes,6
+2026-12-30,00:23,4968,4968 passenger train,személy,Budapest – Győr,1,Vértesszőlős,1
+2026-12-30,00:23,5768,5768 passenger train,személy,Hatvan – Szolnok,,Jászboldogháza-Jánoshida,4
+2026-12-30,00:23,2198,2198 passenger train,személy,Budapest – Esztergom,2,Esztergom-Kertváros,1
+2026-12-30,00:23,2638,2638 passenger train,személy,Budapest – Szolnok,100a,Szolnok,0
+2026-12-30,00:23,9068,9068 passenger train,személy,Budapest – Veszprém,20,Veszprém,0
+2026-12-30,00:23,2978,2978 passenger train,személy,Budapest – Lajosmizse,142,Pestszentimre felső,0
+2026-12-30,00:23,6248,6248 passenger train,személy,Nyíregyháza – Záhony,100,Pátroha,3
+2026-12-30,00:23,2191,2191 passenger train,személy,Budapest – Esztergom,2,Solymár,1
+2026-12-30,00:23,4768,4768 passenger train,személy,Budapest – Székesfehérvár,30a,Székesfehérvár,1
+2026-12-30,00:23,5158,5158 passenger train,személy,Miskolc – Nyíregyháza,80,Rakamaz,7
+2026-12-30,00:23,5018,5018 passenger train,személy,Budapest – Füzesabony,,Adács,0
+2026-12-30,00:23,5021,5021 passenger train,személy,Füzesabony – Miskolc,,Füzesabony,0
+2026-12-30,00:23,4951,4951 passenger train,személy,Budapest – Győr,1,Budapest-Kelenföld,2
+2026-12-30,00:23,2598,2598 passenger train,személy,Budapest – Vác,70,Vác,0
+2026-12-30,00:23,32258,32258 passenger train,személy,Balassagyarmat – Vác,,Dejtár,3
+2026-12-30,00:23,2648,2648 passenger train,személy,Budapest – Szolnok,100a,Hosszúberek-Péteri,2
