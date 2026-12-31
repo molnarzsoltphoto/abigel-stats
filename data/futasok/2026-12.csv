@@ -17622,3 +17622,22 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2026-12-30,19:44,2448,2448 passenger train,személy,Budapest – Vác,70,Budapest-Nyugati,0
 2026-12-30,19:44,32228,32228 passenger train,személy,Diósjenő – Vác,,Fenyveshegy,1
 2026-12-30,19:44,2438,2438 passenger train,személy,Budapest – Vác,70,Göd,1
+2026-12-31,01:24,347,347 DACIA - RUTHENIA fast train,IR,Bucureşti Nord – Wien Westbf,,Lőkösháza,0
+2026-12-31,01:24,2310,2310 passenger train,személy,Budapest – Szob,70,Vác-Alsóváros,0
+2026-12-31,01:24,6098,6098 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2026-12-31,01:24,4810,4810 passenger train,személy,Budapest – Komárom,,Budaörs,2
+2026-12-31,01:24,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Debrecen,0
+2026-12-31,01:24,3610,3610 passenger train,személy,Budapest – Nagykáta,,Gyömrő,1
+2026-12-31,01:24,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Debrecen,0
+2026-12-31,01:24,2610,2610 passenger train,személy,Budapest – Szolnok,100a,Üllő,4
+2026-12-31,01:24,2510,2510 passenger train,személy,Budapest – Vác,70,Vác-Alsóváros,0
+2026-12-31,01:24,2978,2978 passenger train,személy,Budapest – Lajosmizse,142,Hernád,0
+2026-12-31,01:24,3030,3030 passenger train,személy,Budapest – Hatvan,80,Isaszeg,2
+2026-12-31,01:24,4220,4220 passenger train,személy,Budapest – Dunaújváros,42,Százhalombatta,0
+2026-12-31,01:24,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,0
+2026-12-31,01:24,3388,3388 passenger train,személy,Budapest – Szolnok,100a,Tápiógyörgye,0
+2026-12-31,01:24,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Nyíregyháza,0
+2026-12-31,01:24,4951,4951 passenger train,személy,Budapest – Győr,1,Törökbálint,0
+2026-12-31,01:24,2648,2648 passenger train,személy,Budapest – Szolnok,100a,Szolnok,0
+2026-12-31,01:24,2010,2010 passenger train,személy,Budapest – Esztergom,2,Piliscsév,5
+2026-12-31,01:24,4770,4770 passenger train,személy,Budapest – Székesfehérvár,30a,Agárd,8
