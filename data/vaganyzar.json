@@ -1,17 +1,7 @@
 {
- "frissitve": "2026-12-31T15:33:13.040639+01:00",
+ "frissitve": "2027-01-01T00:33:19.409460+01:00",
  "forras": "https://www.mavcsoport.hu/mav-szemelyszallitas/belfoldi-utazas/vaganyzar",
  "tetelek": [
-  {
-   "line": "0",
-   "route": "Budapest – Marosvásárhely",
-   "startRaw": "2026. június 26.",
-   "endRaw": "2026. december 31.",
-   "start": "2026-06-26",
-   "end": "2026-12-31",
-   "desc": "További intézkedésig a 366/367 HARGITA InterCity-vonatok Budapest és Marosvásárhely közötti közvetlen kocsijai nem közlekednek. / Until further notice the direct carriages Between Budapest and Târgu Mureș of the HARGITA 366/367 InterCity trains are cancelled.",
-   "link": "https://www.mavcsoport.hu/sites/default/files/upload/line-lock/10-40_tajekoztato_ic366-367_marosvasarhely_0.pdf"
-  },
   {
    "line": "0",
    "route": "Magyarország – Ukrajna",
