@@ -1,0 +1,38 @@
+datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
+2027-01-01,03:09,2909,2909 passenger train,személy,Budapest – Lajosmizse,142,Gyón,0
+2027-01-01,03:09,5819,5819 passenger train,személy,Hatvan – Somoskőújfalu,81,Salgótarján,0
+2027-01-01,03:09,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Záhony,0
+2027-01-01,03:09,9159,9159 passenger train,személy,Sopron – Szombathely,,Szombathely,0
+2027-01-01,03:09,2330,2330 passenger train,személy,Budapest – Szob,70,Dunakeszi,1
+2027-01-01,03:09,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Szolnok,8
+2027-01-01,03:09,5719,5719 passenger train,személy,Hatvan – Szolnok,,Szolnok,0
+2027-01-01,03:09,3029,3029 passenger train,személy,Budapest – Hatvan,80,Hatvan,0
+2027-01-01,03:09,8029,8029 passenger train,személy,Budapest – Pincehely,,Simontornya,0
+2027-01-01,03:09,3319,3319 passenger train,személy,Budapest – Szolnok,100a,Zagyvarékas,0
+2027-01-01,03:09,6319,6319 passenger train,személy,Debrecen – Mátészalka,,Mátészalka,0
+2027-01-01,03:09,4790,4790 passenger train,személy,Budapest – Székesfehérvár,30a,Tárnok,4
+2027-01-01,03:09,38319,38319 passenger train,személy,Kaposvár – Tab,,Andocs,0
+2027-01-01,03:09,4980,4980 passenger train,személy,Budapest – Győr,1,Győrszentiván,6
+2027-01-01,03:09,2620,2620 passenger train,személy,Budapest – Szolnok,100a,Abony,0
+2027-01-01,03:09,6009,6009 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Püspökladány,9
+2027-01-01,03:09,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Szolnok,0
+2027-01-01,03:09,9829,9829 passenger train,személy,Szombathely – Zalaegerszeg,,Zalaegerszeg,0
+2027-01-01,03:09,346,346 DACIA fast train,IR,Bucureşti Nord – Wien Westbf,,Szolnok,0
+2027-01-01,03:09,4719,4719 passenger train,személy,Budapest – Székesfehérvár,30a,Székesfehérvár,0
+2027-01-01,03:09,4910,4910 passenger train,személy,Budapest – Győr,1,Budapest-Déli,0
+2027-01-01,03:09,9110,9110 passenger train,személy,Szentgotthárd – Szombathely,,Szombathely,0
+2027-01-01,03:09,6019,6019 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Debrecen,0
+2027-01-01,03:09,2619,2619 passenger train,személy,Budapest – Szolnok,100a,Szolnok,0
+2027-01-01,03:09,2020,2020 passenger train,személy,Budapest – Esztergom,2,Klotildliget,3
+2027-01-01,03:09,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,0
+2027-01-01,03:09,50347,50347 DACIA - RUTHENIA fast train,IR,Chop – Wien Westbf,,Záhony,0
+2027-01-01,03:09,6020,6020 passenger train,személy,Budapest – Debrecen,100,Vecsés-Kertekalja,0
+2027-01-01,03:09,2500,2500 passenger train,személy,Budapest – Vác,70,Csörög,1
+2027-01-01,03:09,37710,37710 passenger train,személy,Püspökladány – Vésztő,,Szeghalom,0
+2027-01-01,03:09,36019,36019 passenger train,személy,Nyíregyháza – Vásárosnamény,,Vásárosnamény külső,0
+2027-01-01,03:09,40347,40347 DACIA - RUTHENIA fast train,IR,Kyiv – Wien Westbf,,Záhony,0
+2027-01-01,03:09,32419,32419 passenger train,személy,Fehérgyarmat – Zajta,,Kisszekeres,0
+2027-01-01,03:09,5029,5029 InterRegio,IR,Budapest – Füzesabony,,Füzesabony,0
+2027-01-01,03:09,36319,36319 passenger train,személy,Mátészalka – Tiborszállás,115,Mátészalka,0
+2027-01-01,03:09,2819,2819 passenger train,személy,Budapest – Cegléd,100a,Budai út,1
+2027-01-01,03:09,32410,32410 passenger train,személy,Fehérgyarmat – Mátészalka,,Mátészalka,0
