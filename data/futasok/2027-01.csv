@@ -565,3 +565,29 @@ datum,ido,vonatszam,nev,szegmens,viszonylat,vonal,megallo,keses_perc
 2027-01-01,19:04,3018,3018 MÁTRA InterRegio,IR,Budapest – Gyöngyös,85,Bag,2
 2027-01-01,19:04,2911,2911 passenger train,személy,Budapest – Lajosmizse,142,Örkény,2
 2027-01-01,19:04,38356,38356 passenger train,személy,Kaposvár – Mernye,,Répáspuszta,3
+2027-01-02,00:52,4810,4810 passenger train,személy,Budapest – Komárom,,Bicske alsó,33
+2027-01-02,00:52,2398,2398 passenger train,személy,Budapest – Szob,70,Zebegény,0
+2027-01-02,00:52,3610,3610 passenger train,személy,Budapest – Nagykáta,,Kőbánya felső,0
+2027-01-02,00:52,10,10 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Debrecen,0
+2027-01-02,00:52,2610,2610 passenger train,személy,Budapest – Szolnok,100a,Kőbánya alsó,1
+2027-01-02,00:52,9169,9169 passenger train,személy,Sopron – Szentgotthárd,21,Szentgotthárd,0
+2027-01-02,00:52,4220,4220 passenger train,személy,Budapest – Dunaújváros,42,Budapest-Déli,2
+2027-01-02,00:52,7,7 RUTHENIA fast train,IR,Chop – Szolnok,,Záhony,8
+2027-01-02,00:52,8,8 RUTHENIA fast train,IR,Chop – Szolnok,,Debrecen,2
+2027-01-02,00:52,18748,18748 passenger train,személy,Budapest – Siófok,30,Lepsény,0
+2027-01-02,00:52,2900,2900 passenger train,személy,Budapest – Dabas,,Budapest-Nyugati,1
+2027-01-02,00:52,2010,2010 passenger train,személy,Budapest – Esztergom,2,Solymár,2
+2027-01-02,00:52,4770,4770 passenger train,személy,Budapest – Székesfehérvár,30a,Martonvásár,3
+2027-01-02,00:52,3068,3068 passenger train,személy,Budapest – Hatvan,80,Aszód,0
+2027-01-02,00:52,347,347 DACIA - RUTHENIA fast train,IR,Bucureşti Nord – Wien Westbf,,Lőkösháza,6
+2027-01-02,00:52,2310,2310 passenger train,személy,Budapest – Szob,70,Budapest-Nyugati,0
+2027-01-02,00:52,6098,6098 CÍVIS InterRegio,IR,Budapest – Debrecen,100,Püspökladány,3
+2027-01-02,00:52,4968,4968 passenger train,személy,Budapest – Győr,1,Ács,1
+2027-01-02,00:52,9,9 TRANSCARPATHIA fast train,IR,Budapest – Kyiv,,Nyíregyháza,40
+2027-01-02,00:52,5768,5768 passenger train,személy,Hatvan – Szolnok,,Szolnok,1
+2027-01-02,00:52,2510,2510 passenger train,személy,Budapest – Vác,70,Ivacs,1
+2027-01-02,00:52,2978,2978 passenger train,személy,Budapest – Lajosmizse,142,Ócsa,4
+2027-01-02,00:52,6248,6248 passenger train,személy,Nyíregyháza – Záhony,100,Tuzsér,4
+2027-01-02,00:52,5018,5018 passenger train,személy,Budapest – Füzesabony,,Füzesabony,0
+2027-01-02,00:52,3388,3388 passenger train,személy,Budapest – Szolnok,100a,Nagykáta,0
+2027-01-02,00:52,2648,2648 passenger train,személy,Budapest – Szolnok,100a,Ceglédbercel-Cserő,0
